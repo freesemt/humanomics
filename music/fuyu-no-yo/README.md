@@ -6,6 +6,8 @@
 
 最新版は **[fuyu-no-yo-cafe-richer.mscz](fuyu-no-yo-cafe-richer.mscz)**。対応する試聴音源は [fuyu-no-yo-cafe-richer.wav](fuyu-no-yo-cafe-richer.wav)（約2分22秒）。比較用の前段階は [fuyu-no-yo-cafe-smooth.mscz](fuyu-no-yo-cafe-smooth.mscz) と [WAV](fuyu-no-yo-cafe-smooth.wav)。
 
+Claude と一緒に別のパソコンで作業する場合は、[Claude Cowork の準備メモ](claude-cowork-guide.md)も参照。
+
 1. 下記の MuseScore Studio とピアノ音源を用意する。
 2. `fuyu-no-yo-cafe-richer.mscz` を MuseScore で開く。音源が見つからない場合は、ミキサーの旋律・伴奏の両方に `UprightPianoKW-20220221` を割り当てる。
 3. 変更は別名でローカル保存し、**ファイル → エクスポート → WAV** で試聴用に書き出す。保存時にクラウドとローカルの選択が出る場合、意図しないアップロードを避けるため保存先を確認する。
