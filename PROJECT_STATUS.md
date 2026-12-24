@@ -1,6 +1,6 @@
 # Project Status — Humanomics
 
-**Last Updated**: 2026-09-04
+**Last Updated**: 2026-12-25
 
 > For working conventions and structure, see [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
 
@@ -8,7 +8,14 @@
 
 ## 🎯 Current Task
 
-2026-10-01 対話セッション準備 🔬
+2027-01-07 対話セッション準備（YouTube チャンネル構想）🔬
+- `docs/dialogs/20270107/index.html` に相談内容をまとめていく（必要に応じて軌道修正）
+- 対話は特別な事情がなければ毎月第1木曜日
+- 試作と制作は非公開リポジトリ `humanomics-youtube`
+- 現在の状況と次の作業の詳細は `humanomics-youtube` の `PROJECT_STATUS.md`（2026-12-25 の作業はそこから再開）
+- 保留：`docs/references/honjo-2019-full.html` の誤りの修正
+
+### 以前の準備（2026-10-01）
 - `docs/dialogs/20261001/index.html` 作成済み（次回の主軸メモ）
   - 主軸：新自由主義30年の弊害の検証 — 特に「新自由主義的な考え方 → 非正規雇用拡大」の因果関係
   - 発信方針：因果関係を明確にした上で、結果として生じている弊害を分かりやすく発信する
