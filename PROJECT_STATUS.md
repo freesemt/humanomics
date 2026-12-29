@@ -1,6 +1,6 @@
 # Project Status — Humanomics
 
-**Last Updated**: 2026-12-25
+**Last Updated**: 2026-12-29
 
 > For working conventions and structure, see [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
 
@@ -8,11 +8,13 @@
 
 ## 🎯 Current Task
 
-2027-01-07 対話セッション準備（YouTube チャンネル構想）🔬
-- `docs/dialogs/20270107/index.html` に相談内容をまとめていく（必要に応じて軌道修正）
+2027-01-07 対話セッション：AI で生産性の格差が広がる中の過渡期と、その先を考える 🔬（2026-12-29 に再出発）
+- 目標：どの条件なら何が起こりそうかを、根拠を挙げて議論できる
+- 舞台はパン屋と町。まず自分たちの考える道具として作り、一般向けの調整は後にする
+- `docs/dialogs/20270107/`：`index.html`（動画2本）、`plan.html`（五段階）、`papers.html`（Acemoglu、Korinek・Suh と、見直す前提。確認日 2026-12-29）
+- 次は段階1（一つの店）の話し合い
 - 対話は特別な事情がなければ毎月第1木曜日
-- 試作と制作は非公開リポジトリ `humanomics-youtube`
-- 現在の状況と次の作業の詳細は `humanomics-youtube` の `PROJECT_STATUS.md`（2026-12-25 の作業はそこから再開）
+- 動画の制作は非公開リポジトリ `humanomics-youtube`
 - 保留：`docs/references/honjo-2019-full.html` の誤りの修正
 
 ### 以前の準備（2026-10-01）
